@@ -1,0 +1,11 @@
+A la hora de subir el ejercicio en el examen, creas tu carpeta polyset dentro de rendu y adjuntas los archivos que se indica en el subject que son:
+searchable_array_bag.hpp
+searchable_array_bag.cpp
+searchable_tree_bag.hpp
+searchable_tree_bag.cpp
+set.hpp
+set.cpp
+
+Si quieres compilarlo con el main.cpp que te dan, tendras que además poner todos los archivos que te dan, que en el examen estarán junto con el subject.
+
+c++ *.cpp y se compila todo :) listo
